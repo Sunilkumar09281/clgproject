@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Learning Platform</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>📚 Available Courses</h1>
+
+<ul>
+    {% for course in courses %}
+       <li>
+    <a href="/course/{{ course.id }}">
+        <b>{{ course.name }}</b> – {{ course.duration }}
+    </a>
+</li>
+
+    {% endfor %}
+</ul>
+
+<a href="/admin">Go to Admin Page</a>
+
+</body>
+</html>

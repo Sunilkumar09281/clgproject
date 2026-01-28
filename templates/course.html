@@ -1,0 +1,19 @@
+<h2>{{ course.name }}</h2>
+
+{% for chapter in chapters %}
+    <h3>{{ chapter.title }}</h3>
+
+    <ul>
+    {% for lesson in lessons %}
+        {% if lesson.chapter_id == chapter.id %}
+            <li>
+  <a href="/lesson/{{ lesson.id }}">
+    Day {{ lesson.day }} – {{ lesson.content }}
+  </a>
+</li>
+
+        {% endif %}
+    {% endfor %}
+    </ul>
+
+{% endfor %}

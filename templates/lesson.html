@@ -1,0 +1,15 @@
+<hr>
+
+<h3>🤖 Ask AI (About this lesson)</h3>
+
+<form method="POST" action="/ask-ai/{{ lesson.id }}">
+  <textarea name="question" placeholder="Ask your doubt..." required></textarea><br><br>
+  <button type="submit">Ask AI</button>
+</form>
+
+{% if ai_answer %}
+  <div style="background:#f1f5f9;padding:15px;border-radius:8px;margin-top:15px;">
+    <b>AI Answer:</b><br>
+    {{ ai_answer }}
+  </div>
+{% endif %}
